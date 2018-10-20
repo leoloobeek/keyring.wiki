@@ -1,0 +1,1 @@
+KeyRing allows for custom keyer functions which can allow an offensive operator quickly and efficiently create keyed payloads with whatever technique they come up with!
